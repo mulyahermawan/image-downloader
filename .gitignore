@@ -1,0 +1,12 @@
+# Hasil download default
+downloads/
+*.webp
+
+# File sementara
+.imgdl_tmp.*
+*.tmp
+
+# OS / Editor
+.DS_Store
+*.swp
+*~

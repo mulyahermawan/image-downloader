@@ -1,0 +1,10 @@
+# Contoh daftar URL gambar untuk batch download:
+#   ./bin/imgdl -f examples/urls.txt.example -o ./downloads
+#
+# Aturan:
+# - Satu URL per baris (http:// atau https://)
+# - Baris kosong dan baris yang diawali '#' akan diabaikan
+
+https://example.com/images/photo1.jpg
+https://example.com/images/banner.png
+https://example.com/images/sample.jpg?width=1200
